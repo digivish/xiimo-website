@@ -710,6 +710,12 @@ header[id] {
   background-color: var(--mint-soft);
 }
 
+/* Sunset product: no destination, so no hover affordance. */
+.venture-card--static:hover {
+  transform: none;
+  background-color: var(--surface-raised);
+}
+
 .venture-card-inner {
   display: flex;
   flex-direction: column;
@@ -990,7 +996,8 @@ header[id] {
   margin-bottom: var(--space-2);
 }
 
-.footer-col a {
+.footer-col a,
+.footer-col .footer-static {
   font-size: var(--text-sm);
   line-height: var(--leading-sm);
   color: var(--forest-700);
