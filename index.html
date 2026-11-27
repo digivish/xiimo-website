@@ -3,40 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xiimo — Software Studio for Strategy, Operations &amp; Scale</title>
-  <meta name="description" content="Xiimo is a modern software studio built around clarity, trust, and long-term growth. We engineer focused, operator-grade products across hospitality, commerce, and compliance." />
+  <title>Xiimo — Software studio for hospitality, commerce, and compliance</title>
+  <meta name="description" content="Xiimo is an independent software studio. Six products shipped across hospitality, commerce, and compliance, including one acquisition." />
   <meta name="author" content="Xiimo Studio" />
+  <meta name="theme-color" content="#bfead4" />
   <link rel="canonical" href="https://xiimo.com/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xiimo.com/" />
-  <meta property="og:title" content="Xiimo — Software Studio" />
-  <meta property="og:description" content="A modern software studio built around clarity, trust, and long-term growth. Shipped ventures in hospitality, commerce, and compliance." />
+  <meta property="og:title" content="Xiimo — Software studio" />
+  <meta property="og:description" content="Six products shipped across hospitality, commerce, and compliance. Each one removes a single operational bottleneck." />
   <meta property="og:image" content="https://xiimo.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Xiimo studio wordmark on a mint background." />
   <meta property="og:site_name" content="Xiimo" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Xiimo — Software Studio" />
-  <meta name="twitter:description" content="A modern software studio built around clarity, trust, and long-term growth." />
+  <meta name="twitter:title" content="Xiimo — Software studio" />
+  <meta name="twitter:description" content="Six products shipped across hospitality, commerce, and compliance." />
   <meta name="twitter:image" content="https://xiimo.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Xiimo studio wordmark on a mint background." />
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="alternate icon" href="/favicon.ico" />
 
-  <!-- Self-Hosted Typography: Aeonik Preloads -->
+  <!-- Self-hosted typography -->
   <link rel="preload" href="/fonts/Aeonik-Bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/Aeonik-Regular.woff2" as="font" type="font/woff2" crossorigin />
-
-  <!-- Typography: Plus Jakarta Sans (Body) + JetBrains Mono (Technical) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/fonts/PlusJakartaSans-var.woff2" as="font" type="font/woff2" crossorigin />
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/style.css?v=6" />
+
+  <!-- Progressive enhancement flag: reveals only hide content when JS runs -->
+  <script>document.documentElement.classList.add('js');</script>
 
   <!-- Structured Data (JSON-LD) for SEO -->
   <script type="application/ld+json">
@@ -50,7 +54,7 @@
         "url": "https://xiimo.com/",
         "logo": "https://xiimo.com/favicon.svg",
         "email": "hello@xiimo.com",
-        "description": "A modern software studio designed for leadership, strategy, and innovation-driven organizations.",
+        "description": "An independent software studio shipping focused products for hospitality, commerce, and compliance.",
         "foundingLocation": "Canada"
       },
       {
@@ -116,9 +120,11 @@
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
   <!-- Navigation -->
   <header class="site-header" id="top">
-    <div class="header-inner container">
+    <div class="header-inner">
       <a href="#top" class="brand" aria-label="Xiimo home">
         <span class="brand-monogram">
           <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
@@ -129,27 +135,27 @@
         <span class="brand-wordmark">xiimo</span>
       </a>
 
-      <nav class="desktop-nav" aria-label="Main Navigation">
-        <a href="#ventures" class="nav-link">Work</a>
-        <a href="#philosophy" class="nav-link">Approach</a>
-        <a href="#inquiries" class="nav-cta">Inquiries</a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#ventures" class="nav-link" data-nav>Work</a>
+        <a href="#philosophy" class="nav-link" data-nav>Approach</a>
+        <a href="#inquiries" class="nav-cta">Start a conversation</a>
       </nav>
 
-      <button class="mobile-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+      <button class="mobile-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
         <span></span>
         <span></span>
       </button>
     </div>
 
-    <!-- Mobile Drawer -->
+    <!-- Mobile drawer -->
     <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
-      <nav class="mobile-nav-links">
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
         <a href="#ventures" class="mobile-nav-item">Work</a>
         <a href="#philosophy" class="mobile-nav-item">Approach</a>
-        <a href="#inquiries" class="mobile-nav-item">Inquiries</a>
+        <a href="#inquiries" class="mobile-nav-item">Start a conversation</a>
       </nav>
       <div class="mobile-drawer-contact">
-        <span class="label">Direct Inquiries</span>
+        <span class="label">Direct inquiries</span>
         <a href="mailto:hello@xiimo.com" class="email">hello@xiimo.com</a>
       </div>
     </div>
@@ -157,44 +163,48 @@
 
   <main id="main-content">
 
-    <!-- Hero Showcase: Fresh Luminous Mint & Forest Green Editorial Canvas -->
+    <!-- Hero -->
     <section class="hero-canvas">
       <div class="container hero-container">
-        
+
         <div class="hero-content">
           <div class="hero-brand-headline">
             <span class="studio-mark">xiimo</span>
           </div>
 
           <h1 class="hero-statement">
-            A software studio designed for leadership, strategy, and operational scale.
+            We build software that removes one operational bottleneck at a time.
           </h1>
 
           <p class="hero-subtext">
-            We build focused, operator-grade software that eliminates real bottlenecks across hospitality, commerce, and compliance. No bloated feature suites, no speculative roadmaps.
+            Six products shipped across hospitality, commerce, and compliance. Each replaces a spreadsheet, a group chat, or a manual process with software the operator uses every shift.
           </p>
 
           <div class="hero-actions">
-            <a href="#ventures" class="btn btn-dark">
-              <span>View Selected Work</span>
-            </a>
+            <a href="#ventures" class="btn btn-dark">View selected work</a>
           </div>
+
+          <ul class="hero-proof">
+            <li><strong>6</strong> products shipped</li>
+            <li><strong>1</strong> acquired</li>
+            <li><strong>3</strong> verticals</li>
+          </ul>
         </div>
 
       </div>
     </section>
 
-    <!-- Ventures Section (Tight 3x2 Grid Inspired by Modern Fintech / Web3 Portfolio) -->
+    <!-- Ventures -->
     <section class="ventures-section" id="ventures" aria-labelledby="ventures-heading">
       <div class="container">
 
-        <div class="lead-title-row">
+        <div class="lead-title-row" data-reveal>
           <div class="section-lead">
             <h2 id="ventures-heading" class="lead-title">
-              <span class="title-bold">Selected</span> <span class="title-muted">Ventures</span>
+              <span class="title-bold">Selected</span> <span class="title-muted">ventures</span>
             </h2>
             <p class="lead-desc">
-              Focused software platforms built to solve operational bottlenecks across hospitality, commerce, and compliance.
+              Six products in production. Each one owns a single workflow and stays out of the rest.
             </p>
           </div>
         </div>
@@ -202,14 +212,14 @@
         <div class="ventures-grid">
 
           <!-- Tableline -->
-          <article class="venture-card">
+          <article class="venture-card" data-reveal>
             <div class="venture-card-inner">
               <div class="venture-card-top">
                 <h3 class="venture-name">Tableline</h3>
-                <span class="venture-subtitle">Hospitality Operations</span>
+                <span class="venture-subtitle">Hospitality operations</span>
               </div>
               <p class="venture-summary">
-                Weekly shift orchestrator for multi-unit restaurant operators. Replaces spreadsheet chaos with direct team delivery.
+                Weekly shift orchestrator for multi unit restaurant operators. Replaces spreadsheet chaos with direct team delivery.
               </p>
               <div class="venture-card-bottom">
                 <div class="venture-geometric-mark" aria-hidden="true">
@@ -223,7 +233,7 @@
                   </svg>
                 </div>
                 <a href="https://tableline.xiimo.com" target="_blank" rel="noopener noreferrer" class="venture-action-btn" aria-label="Visit Tableline (opens in new tab)">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 8h10M9 4l4 4-4 4"/>
                   </svg>
                 </a>
@@ -232,11 +242,11 @@
           </article>
 
           <!-- CateringHero -->
-          <article class="venture-card">
+          <article class="venture-card" data-reveal data-reveal-delay="1">
             <div class="venture-card-inner">
               <div class="venture-card-top">
                 <h3 class="venture-name">CateringHero</h3>
-                <span class="venture-subtitle">Commerce &amp; Foodservice</span>
+                <span class="venture-subtitle">Commerce and foodservice</span>
               </div>
               <p class="venture-summary">
                 Turnkey catering menu builder and ordering workflows for commercial kitchens operating on Shopify.
@@ -250,7 +260,7 @@
                   </svg>
                 </div>
                 <a href="https://cateringhero.xiimo.com" target="_blank" rel="noopener noreferrer" class="venture-action-btn" aria-label="Visit CateringHero (opens in new tab)">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 8h10M9 4l4 4-4 4"/>
                   </svg>
                 </a>
@@ -259,14 +269,14 @@
           </article>
 
           <!-- VendorGhosted -->
-          <article class="venture-card">
+          <article class="venture-card" data-reveal>
             <div class="venture-card-inner">
               <div class="venture-card-top">
                 <h3 class="venture-name">VendorGhosted</h3>
-                <span class="venture-subtitle">Invoice Recovery &amp; Accounts Receivable</span>
+                <span class="venture-subtitle">Invoice recovery and accounts receivable</span>
               </div>
               <p class="venture-summary">
-                Autonomous invoice recovery for contractors. Links via Gmail OAuth to execute calibrated escalation curves.
+                Autonomous invoice recovery for contractors. Links through Gmail OAuth to run calibrated escalation curves.
               </p>
               <div class="venture-card-bottom">
                 <div class="venture-geometric-mark" aria-hidden="true">
@@ -278,7 +288,7 @@
                   </svg>
                 </div>
                 <a href="https://vendorghosted.com" target="_blank" rel="noopener noreferrer" class="venture-action-btn" aria-label="Visit VendorGhosted (opens in new tab)">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 8h10M9 4l4 4-4 4"/>
                   </svg>
                 </a>
@@ -287,11 +297,11 @@
           </article>
 
           <!-- Beamm / Paytouch -->
-          <article class="venture-card">
+          <article class="venture-card" data-reveal data-reveal-delay="1">
             <div class="venture-card-inner">
               <div class="venture-card-top">
                 <h3 class="venture-name">Beamm <span class="venture-subname">/ Paytouch</span></h3>
-                <span class="venture-subtitle">Enterprise Point of Sale &middot; Acquired</span>
+                <span class="venture-subtitle">Enterprise point of sale, acquired</span>
               </div>
               <p class="venture-summary">
                 Enterprise cloud restaurant POS, table management, and kitchen dispatch suite. Acquired by Paytouch.
@@ -307,7 +317,7 @@
                   </svg>
                 </div>
                 <a href="https://trynestor.com" target="_blank" rel="noopener noreferrer" class="venture-action-btn" aria-label="Visit Paytouch archive (opens in new tab)">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 8h10M9 4l4 4-4 4"/>
                   </svg>
                 </a>
@@ -316,14 +326,14 @@
           </article>
 
           <!-- AskZoe -->
-          <article class="venture-card">
+          <article class="venture-card" data-reveal>
             <div class="venture-card-inner">
               <div class="venture-card-top">
                 <h3 class="venture-name">AskZoe</h3>
-                <span class="venture-subtitle">Clean Energy &amp; Mobility</span>
+                <span class="venture-subtitle">Clean energy and mobility</span>
               </div>
               <p class="venture-summary">
-                Comprehensive Canadian EV guide. Real-world range modeling, provincial incentive stacking, and total cost of ownership.
+                Canadian EV guide with real world range modeling, provincial incentive stacking, and total cost of ownership.
               </p>
               <div class="venture-card-bottom">
                 <div class="venture-geometric-mark" aria-hidden="true">
@@ -347,7 +357,7 @@
                   </svg>
                 </div>
                 <a href="https://askzoe.ca" target="_blank" rel="noopener noreferrer" class="venture-action-btn" aria-label="Visit AskZoe (opens in new tab)">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 8h10M9 4l4 4-4 4"/>
                   </svg>
                 </a>
@@ -356,14 +366,14 @@
           </article>
 
           <!-- Madeproof -->
-          <article class="venture-card">
+          <article class="venture-card" data-reveal data-reveal-delay="1">
             <div class="venture-card-inner">
               <div class="venture-card-top">
                 <h3 class="venture-name">Madeproof</h3>
-                <span class="venture-subtitle">Regulatory Compliance</span>
+                <span class="venture-subtitle">Regulatory compliance</span>
               </div>
               <p class="venture-summary">
-                Supply chain provenance ledger for FTC "Made in USA" compliance. Tamper-evident cryptographic audit packets.
+                Supply chain provenance ledger for FTC Made in USA compliance. Tamper evident cryptographic audit packets.
               </p>
               <div class="venture-card-bottom">
                 <div class="venture-geometric-mark" aria-hidden="true">
@@ -377,7 +387,7 @@
                   </svg>
                 </div>
                 <a href="#inquiries" class="venture-action-btn" aria-label="Inquire about Madeproof private deployment">
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 8h10M9 4l4 4-4 4"/>
                   </svg>
                 </a>
@@ -390,60 +400,62 @@
       </div>
     </section>
 
-    <!-- Studio Philosophy -->
+    <!-- Studio philosophy -->
     <section class="philosophy-section" id="philosophy" aria-labelledby="philosophy-heading">
-      <div class="container">
+      <div class="container philosophy-layout">
 
-        <div class="section-lead">
-          <h2 id="philosophy-heading" class="lead-title">How We Build</h2>
-          <p class="lead-desc">
-            We operate as an independent digital studio. No bloated venture roadmaps, no speculative features — only software that directly serves the operator.
-          </p>
+        <div class="philosophy-lead" data-reveal>
+          <div class="section-lead">
+            <h2 id="philosophy-heading" class="lead-title">How we build</h2>
+            <p class="lead-desc">
+              We work as an independent studio, usually alongside one operator at a time. The work is narrow on purpose.
+            </p>
+          </div>
         </div>
 
-        <div class="principles-grid">
-          
-          <div class="principle-box">
-            <h3 class="principle-title">Operational Clarity</h3>
-            <p class="principle-text">
-              We design software for real people in high-friction environments — the shift manager on an iPad behind the bar, the caterer prepping deliveries, or the founder verifying supply chains. Usability is an operational imperative.
-            </p>
-          </div>
+        <div class="principles-list">
 
-          <div class="principle-box">
-            <h3 class="principle-title">Scope Discipline</h3>
+          <article class="principle-box" data-reveal>
+            <h3 class="principle-title">Operational clarity</h3>
             <p class="principle-text">
-              Every venture addresses one distinct, painful operational bottleneck. We refuse to construct bloated "all-in-one" suites that do ten things poorly. We solve one problem completely and get out of the way.
+              We design for people in high friction environments: the shift manager on an iPad behind the bar, the caterer prepping deliveries, the founder verifying a supply chain. Usability is an operational requirement, not a finishing touch.
             </p>
-          </div>
+          </article>
 
-          <div class="principle-box">
-            <h3 class="principle-title">Engineered for Longevity</h3>
+          <article class="principle-box" data-reveal>
+            <h3 class="principle-title">Scope discipline</h3>
             <p class="principle-text">
-              We build on battle-tested relational databases, strict schemas, and clean type-safe systems. Software architected to run reliably for years with near-zero ongoing maintenance.
+              Every venture answers one painful bottleneck. We refuse to build suites that do ten things poorly. We solve one problem completely and get out of the way.
             </p>
-          </div>
+          </article>
+
+          <article class="principle-box" data-reveal>
+            <h3 class="principle-title">Engineered for longevity</h3>
+            <p class="principle-text">
+              We build on battle tested relational databases, strict schemas, and typed systems. Software that runs reliably for years with near zero upkeep.
+            </p>
+          </article>
 
         </div>
 
       </div>
     </section>
 
-    <!-- Inquiries Statement (Deep Forest Green Inverted Statement) -->
+    <!-- Inquiries -->
     <section class="inquiries-section" id="inquiries" aria-labelledby="inquiries-heading">
       <div class="container">
 
-        <div class="inquiries-card">
+        <div class="inquiries-card" data-reveal>
           <div class="inquiries-content">
             <h2 id="inquiries-heading" class="inquiries-title">
               Have an operational problem that needs solving?
             </h2>
             <p class="inquiries-desc">
-              Xiimo takes on select technical advisory roles and joint venture builds in underserved vertical industries. If you possess deep domain insight into a workflow bottleneck, let's talk.
+              We take on a small number of advisory roles and joint venture builds in industries we can learn deeply. If you know a workflow that is broken, tell us what it costs you.
             </p>
             <div class="inquiries-contact-row">
               <a href="mailto:hello@xiimo.com" class="inquiries-email-link">hello@xiimo.com</a>
-              <span class="inquiries-location-note">Based in Canada &middot; Advisory &amp; Co-Founding</span>
+              <span class="inquiries-location-note">Based in Canada &middot; Advisory and cofounding</span>
             </div>
           </div>
         </div>
@@ -456,7 +468,7 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-content">
-      
+
       <div class="footer-left">
         <div class="footer-brand">
           <svg width="22" height="22" viewBox="0 0 28 28" fill="none" aria-hidden="true">
@@ -466,35 +478,41 @@
           <span class="brand-text">xiimo</span>
         </div>
         <p class="footer-blurb">
-          An independent software studio building focused, operator-grade products for high-friction industries.
+          An independent software studio building focused, operator grade products for high friction industries.
         </p>
       </div>
 
       <div class="footer-nav-group">
-        <div class="footer-col">
+        <nav class="footer-col" aria-label="Ventures">
           <span class="col-head">Ventures</span>
           <a href="https://tableline.xiimo.com" target="_blank" rel="noopener">Tableline</a>
           <a href="https://cateringhero.xiimo.com" target="_blank" rel="noopener">CateringHero</a>
           <a href="https://vendorghosted.com" target="_blank" rel="noopener">VendorGhosted</a>
           <a href="https://trynestor.com" target="_blank" rel="noopener">Beamm / Paytouch</a>
           <a href="https://askzoe.ca" target="_blank" rel="noopener">AskZoe</a>
-        </div>
+          <a href="#inquiries">Madeproof</a>
+        </nav>
 
-        <div class="footer-col">
+        <nav class="footer-col" aria-label="Studio">
           <span class="col-head">Studio</span>
           <a href="#ventures">Work</a>
           <a href="#philosophy">Approach</a>
           <a href="#inquiries">Inquiries</a>
-        </div>
+        </nav>
       </div>
 
       <div class="footer-sub-bar">
         <div class="copy-text">
           &copy; <span id="currentYear">2026</span> Xiimo. All rights reserved.
         </div>
+        <div class="legal-links">
+          <a href="/privacy.html">Privacy</a>
+          <span class="bullet" aria-hidden="true">&bull;</span>
+          <a href="/terms.html">Terms</a>
+        </div>
         <div class="infra-text">
           <span>Vancouver &amp; Toronto</span>
-          <span class="bullet">&bull;</span>
+          <span class="bullet" aria-hidden="true">&bull;</span>
           <a href="#top" class="top-anchor">Back to top</a>
         </div>
       </div>
@@ -502,6 +520,6 @@
     </div>
   </footer>
 
-  <script src="/app.js"></script>
+  <script src="/app.js?v=6"></script>
 </body>
 </html>

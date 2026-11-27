@@ -3,53 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Page Not Found — Xiimo</title>
+  <title>Page not found — Xiimo</title>
+  <meta name="description" content="The page you requested does not exist. Return to the Xiimo studio overview." />
   <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#bfead4" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preload" href="/fonts/Aeonik-Bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/Aeonik-Regular.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css" />
-  <style>
-    .error-wrap {
-      min-height: 75vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 2.5rem;
-    }
-    .error-code {
-      font-family: var(--font-mono);
-      font-size: 0.85rem;
-      color: var(--c-forest-muted);
-      letter-spacing: 0.1em;
-      margin-bottom: 1.25rem;
-      text-transform: uppercase;
-    }
-    .error-title {
-      font-family: var(--font-brand);
-      font-size: clamp(2.25rem, 4.5vw, 3.5rem);
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      color: var(--c-forest-deep);
-      margin-bottom: 1rem;
-    }
-    .error-desc {
-      color: var(--c-text-secondary);
-      max-width: 460px;
-      margin-bottom: 2.25rem;
-      line-height: 1.65;
-      font-size: 1.05rem;
-    }
-  </style>
+  <link rel="preload" href="/fonts/PlusJakartaSans-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/style.css?v=6" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
   <header class="site-header">
-    <div class="header-inner container">
+    <div class="header-inner">
       <a href="/" class="brand" aria-label="Xiimo home">
         <span class="brand-monogram">
           <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
@@ -59,15 +29,17 @@
         </span>
         <span class="brand-wordmark">xiimo</span>
       </a>
-      <a href="/" class="nav-cta">&larr; Return Home</a>
+      <a href="/" class="nav-cta">&larr; Return home</a>
     </div>
   </header>
 
-  <main class="container error-wrap">
-    <div class="error-code">404 // Route Not Located</div>
-    <h1 class="error-title">Page Not Found</h1>
-    <p class="error-desc">The requested resource is unavailable or has moved to an updated route.</p>
-    <a href="/" class="btn btn-dark">Return to Studio Overview</a>
+  <main id="main-content" class="container error-wrap">
+    <p class="error-code">404 // Route not located</p>
+    <h1 class="error-title">Page not found</h1>
+    <p class="error-desc">This page moved, or it never existed. The studio overview is the best place to pick the thread back up.</p>
+    <a href="/" class="btn btn-dark">Return to studio overview</a>
   </main>
+
+  <script src="/app.js?v=6"></script>
 </body>
 </html>
