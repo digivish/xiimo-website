@@ -707,20 +707,31 @@ header[id] {
     background-color var(--dur-color) var(--ease);
 }
 
-.venture-card:nth-child(1) {
-  grid-column: span 7;
-}
+/* Asymmetric rows on wide screens; the final card spans the full width. */
+@media (min-width: 1025px) {
+  .venture-card:nth-child(1) {
+    grid-column: span 7;
+  }
 
-.venture-card:nth-child(2) {
-  grid-column: span 5;
-}
+  .venture-card:nth-child(2) {
+    grid-column: span 5;
+  }
 
-.venture-card:nth-child(3) {
-  grid-column: span 5;
-}
+  .venture-card:nth-child(3) {
+    grid-column: span 5;
+  }
 
-.venture-card:nth-child(4) {
-  grid-column: span 7;
+  .venture-card:nth-child(4) {
+    grid-column: span 7;
+  }
+
+  .venture-card:nth-child(7) {
+    grid-column: 1 / -1;
+  }
+
+  .venture-card:nth-child(7) .venture-summary {
+    max-width: 72ch;
+  }
 }
 
 .venture-card:hover {
@@ -1178,16 +1189,6 @@ header[id] {
    Responsive
    ========================================================================== */
 @media (max-width: 1024px) {
-  .venture-card,
-  .venture-card:nth-child(1),
-  .venture-card:nth-child(2),
-  .venture-card:nth-child(3),
-  .venture-card:nth-child(4),
-  .venture-card:nth-child(5),
-  .venture-card:nth-child(6) {
-    grid-column: span 6;
-  }
-
   .philosophy-layout {
     grid-template-columns: 1fr;
     gap: var(--space-9);
@@ -1229,13 +1230,7 @@ header[id] {
 }
 
 @media (max-width: 640px) {
-  .venture-card,
-  .venture-card:nth-child(1),
-  .venture-card:nth-child(2),
-  .venture-card:nth-child(3),
-  .venture-card:nth-child(4),
-  .venture-card:nth-child(5),
-  .venture-card:nth-child(6) {
+  .venture-card {
     grid-column: 1 / -1;
   }
 
