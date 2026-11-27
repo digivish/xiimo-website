@@ -586,35 +586,6 @@ header[id] {
   gap: var(--space-5);
 }
 
-.hero-proof {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-5) var(--space-7);
-  margin-top: var(--space-8);
-  padding-top: var(--space-5);
-  border-top: 1px solid var(--border-medium);
-  width: 100%;
-}
-
-.hero-proof li {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-3);
-  font-size: var(--text-sm);
-  line-height: var(--leading-sm);
-  color: var(--forest-700);
-}
-
-.hero-proof strong {
-  font-family: var(--font-brand);
-  font-size: var(--text-2xl);
-  line-height: 1;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  color: var(--forest-950);
-  font-variant-numeric: tabular-nums;
-}
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -1232,10 +1203,6 @@ header[id] {
 @media (max-width: 640px) {
   .venture-card {
     grid-column: 1 / -1;
-  }
-
-  .hero-proof {
-    gap: var(--space-4) var(--space-6);
   }
 }
 
